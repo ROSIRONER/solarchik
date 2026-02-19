@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solar Pro — карточка товара</title>
+    <meta name="description" content="Подробная карточка товара Solar Pro: характеристики, FAQ, доставка, гарантия." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">SolarChik</a>
+        <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="index.html">Главная</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="technology.html">О технологии</a>
+          <a href="delivery.html">Доставка и оплата</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container product-layout">
+        <section>
+          <h1>Solar Pro</h1>
+          <p class="price">9 900 ₽</p>
+          <p>Продвинутая соларографическая камера для долгосрочных художественных и коммерческих проектов.</p>
+          <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=1100&q=80" alt="Solar Pro общий вид" />
+            <img src="https://images.unsplash.com/photo-1504203700686-0f16e4f3ef6d?auto=format&fit=crop&w=900&q=80" alt="Результат соларографии" />
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="Съёмка в городской среде" />
+          </div>
+        </section>
+
+        <aside class="card order-panel">
+          <h2>Быстрый заказ без регистрации</h2>
+          <form>
+            <label>Имя <input type="text" placeholder="Ваше имя" required /></label>
+            <label>Телефон <input type="tel" placeholder="+7 (___) ___-__-__" required /></label>
+            <label>Email <input type="email" placeholder="you@example.ru" /></label>
+            <button class="btn btn-primary" type="submit">Купить</button>
+            <a class="btn btn-secondary" href="contacts.html">Задать вопрос</a>
+          </form>
+          <p class="hint">При необходимости подключим вашу CRM (Bitrix24 / amoCRM).</p>
+        </aside>
+      </div>
+
+      <div class="container section">
+        <h2>Характеристики</h2>
+        <ul class="specs">
+          <li><strong>Материал корпуса:</strong> алюминиевый сплав + защитное покрытие</li>
+          <li><strong>Срок экспозиции:</strong> 30–120 дней</li>
+          <li><strong>Температурный режим:</strong> от -30°C до +45°C</li>
+          <li><strong>Крепление:</strong> универсальное, антивандальное</li>
+          <li><strong>Комплектация:</strong> камера, бумага, крепёж, инструкция</li>
+        </ul>
+
+        <h2>Видео/анимация</h2>
+        <div class="video-placeholder">Демонстрационный ролик будет подключён через YouTube/VK Video.</div>
+
+        <h2>Доставка и гарантия</h2>
+        <p>Доставка по всей России от 1 до 7 дней. Гарантия 12 месяцев, обмен и возврат по закону РФ.</p>
+
+        <h2>FAQ</h2>
+        <details>
+          <summary>Нужны ли специальные навыки?</summary>
+          <p>Нет. Камера поставляется с простыми инструкциями и поддержкой менеджера.</p>
+        </details>
+        <details>
+          <summary>Подходит ли камера для бизнеса?</summary>
+          <p>Да. Мы делаем B2B-комплекты для ивентов, бренд-зон и рекламных кампаний.</p>
+        </details>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 SolarChik</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

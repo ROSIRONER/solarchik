@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты — SolarChik</title>
+    <meta name="description" content="Связаться с менеджером SolarChik: форма, телефон, email, WhatsApp, Telegram." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">SolarChik</a>
+        <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="index.html">Главная</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="technology.html">О технологии</a>
+          <a href="delivery.html">Доставка и оплата</a>
+          <a href="contacts.html" aria-current="page">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container contact-layout">
+        <section>
+          <h1>Контакты</h1>
+          <p class="lead">Оставьте заявку — менеджер свяжется с вами в рабочее время.</p>
+          <form class="card contact-form">
+            <label>Имя <input type="text" required /></label>
+            <label>Телефон <input type="tel" required /></label>
+            <label>Email <input type="email" /></label>
+            <label>Комментарий <textarea rows="4" placeholder="Опишите задачу"></textarea></label>
+            <button class="btn btn-primary" type="submit">Отправить заявку</button>
+          </form>
+        </section>
+
+        <aside class="card contact-info">
+          <h2>Связаться напрямую</h2>
+          <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+          <p>Email: <a href="mailto:hello@solarchik.ru">hello@solarchik.ru</a></p>
+          <p>WhatsApp: <a href="#">@solarchik</a></p>
+          <p>Telegram: <a href="#">@solarchik_support</a></p>
+          <p class="hint">Для B2B запросов отправьте реквизиты, бюджет и сроки проекта.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 SolarChik</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
